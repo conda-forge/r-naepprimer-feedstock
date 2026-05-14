@@ -1,4 +1,4 @@
-{% set version = '1.0.1' %}
+{% set version = "1.0.2" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/NAEPprimer_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/NAEPprimer/NAEPprimer_{{ version }}.tar.gz
-  sha256: 54289cf7977d5efedc35a63f8ab010a583f176e82923871065ce2bdb76a4e1a6
+  sha256: 0030b9ffa4e8826a556c14a3d7bc2c35995f7f035a9601c2eebe4014249b38da
 
 build:
-  number: 4
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
@@ -34,8 +34,7 @@ test:
 about:
   home: https://CRAN.R-project.org/package=NAEPprimer
   license: GPL-2.0-only
-  summary: Contains a sample of the 2005 Grade 8 Mathematics data from the National Assessment
-    of Educational Progress (NAEP). This data set is called the NAEP Primer.
+  summary: Contains a sample of the 2005 Grade 8 Mathematics data from the National Assessment of Educational Progress (NAEP). This data set is called the NAEP Primer.
   license_family: GPL2
   license_file:
     - '{{ environ["PREFIX"] }}/lib/R/share/licenses/GPL-2'
