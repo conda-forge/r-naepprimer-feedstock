@@ -3,7 +3,7 @@
 
 package:
   name: r-naepprimer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0030b9ffa4e8826a556c14a3d7bc2c35995f7f035a9601c2eebe4014249b38da
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
